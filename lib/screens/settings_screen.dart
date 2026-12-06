@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../services/app_controller.dart';
 import '../utils/strings.dart';
@@ -92,7 +92,7 @@ class SettingsScreen extends StatelessWidget {
             ListTile(
               leading: const Icon(Icons.info_outline),
               title: Text(s.t('appInfo')),
-              subtitle: Text('Pickture $kAppVersion'),
+              subtitle: const Text('Pickture $kAppVersion'),
               onTap: () => showAboutDialog(
                 context: context,
                 applicationName: 'Pickture',

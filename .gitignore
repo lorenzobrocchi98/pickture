@@ -124,3 +124,7 @@ app.*.symbols
 
 # macOS
 .DS_Store
+
+# IDE files created by flutter create
+.idea/
+*.iml

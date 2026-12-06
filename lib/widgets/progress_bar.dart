@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Visible progress indicator with a text label (procedure §15).
 class ReviewProgressBar extends StatelessWidget {
