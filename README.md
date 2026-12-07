@@ -1,5 +1,5 @@
 # Pickture
-
+Didn't like all the spammy apps and tried to build one with Claude.
 A free, offline photo-cleaning app for iOS and Android, built with Flutter.
 Swipe right to mark a photo **KEEP**, swipe left to mark it **DELETE**. A swipe
 never deletes anything: photos are deleted only after you open the deletion
